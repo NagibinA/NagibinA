@@ -54,10 +54,7 @@
 
 ---
 
-## 📊 Статистика
 
-![GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=NagibinA&show_icons=true&theme=dark)
----
 
 ## ⭐ Поддержать
 
